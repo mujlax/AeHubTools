@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "version": "1.4.16",
+      "date": "2026-12-15",
+      "changes": [
+        "При переносе одиночного текстового слоя в открытую композицию добавляется один редактируемый TextLayer с сохранением позиционирования."
+      ],
+      "downloadUrl": "https://github.com/mujlax/AeHubTools/releases/download/v1.4.16/animation_script_1.4.16.zip"
+    },
+    {
       "version": "1.4.14",
       "date": "2026-12-15",
       "changes": [
