@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "version": "1.4.14",
+      "date": "2026-12-15",
+      "changes": [
+        "AeHubTools принимает слои и фреймы из BB Figma Agent. Импорт создаёт новую композицию или добавляет слои в открытую. Виджет показывает текущий проект и состояние подключения."
+      ],
+      "downloadUrl": "https://github.com/mujlax/AeHubTools/releases/download/v1.4.14/animation_script_1.4.14.zip"
+    },
+    {
       "version": "1.4.13",
       "date": "2026-10-16",
       "changes": [
